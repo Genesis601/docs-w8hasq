@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resources-uh64wx.alexistogel5ijh.sbs/sitemap.xml
